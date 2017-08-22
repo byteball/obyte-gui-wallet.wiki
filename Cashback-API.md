@@ -18,7 +18,7 @@ and pass the following parameters:
 * `partner_cashback_percentage`: (number) the percentage of the amount you want to pay to the customer out of your own funds.  Byteball will add the same percentage out of the distribution fund (merchant match).  Default it 0.  You have to deposit the funds in advance in order to fund this option.
 * `purchase_unit`: (string) unit of the customer's purchase if it was paid in GBYTE.
 
-== Response format
+## Response format
 
 The response is in JSON format.  It always contains a `result` field, which is either 'ok' or 'error'.
 
