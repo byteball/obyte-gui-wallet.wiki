@@ -4,6 +4,8 @@ After you accepted payment from the customer, you use this API to request cashba
 
 `https://byte.money/new_purchase`
 
+(for testnet use `https://byte.money/test/new_purchase`)
+
 and pass the following parameters:
 
 * `partner`: (string) your partner name you were assigned when you signed up for the program.
