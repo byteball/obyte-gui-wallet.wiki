@@ -18,7 +18,7 @@ and pass the following parameters:
 * `currency`: (string) currency of the purchase.  Supported values: USD, EUR, RUR, GBYTE, BTC.  If the purchase was paid in any other currency, you should convert its amount to any of the supported currencies except GBYTE.
 * `currency_amount`: (number) amount of the purchase in `currency`.
 * `partner_cashback_percentage`: (number) the percentage of the amount you want to pay to the customer out of your own funds in addition to the regular cashback.  Byteball will add the same percentage out of the distribution fund (merchant match).  Default it 0.  You have to deposit the funds in advance in order to fund this option.
-* `purchase_unit`: (string) unit of the customer's purchase if it was paid in GBYTE.
+* `purchase_unit`: (string) unit (transaction id) of the customer's purchase if it was paid in GBYTE.
 
 ## Response format
 
